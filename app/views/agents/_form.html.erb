@@ -1,0 +1,11 @@
+<%= form_for(agent) do |form| %>
+  <%= form.label :name %>
+  <%= form.text_field :name %>
+
+  <%= form.label :email %>
+  <%= form.email_field :email %>
+
+  <div class="actions">
+    <%= form.submit %>
+  </div>
+<% end %>

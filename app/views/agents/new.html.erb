@@ -1,0 +1,7 @@
+<h1 class="text-3xl font-bold mb-8">Create Agent</h1>
+
+<%= form_with model: @agent, url: agents_path, local: true, class: "mb-8" do |f| %>
+  <%= f.text_field :name, placeholder: "Enter agent name...", class: "w-full p-3 border rounded" %>
+  <%= f.text_area :description, placeholder: "Enter agent description...", class: "w-full p-3 border rounded mt-4" %>
+  <%= f.submit "Create Agent", class: "mt-4 bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700" %>
+<% end %>

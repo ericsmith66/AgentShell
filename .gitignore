@@ -1,0 +1,9 @@
+.env*
+agent_logs/
+log/
+tmp/
+storage/
+.DS_Store
+*.log
+node_modules/
+public/packs/

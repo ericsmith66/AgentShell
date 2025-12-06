@@ -1,0 +1,17 @@
+<h1 class="text-3xl font-bold mb-8">Greeting Dashboard</h1>
+
+<%= form_with model: @greeting, url: create_greeting_path, local: true, class: "mb-8" do |f| %>
+  <%= f.text_area :message, placeholder: "Enter your greeting...", class: "w-full p-3 border rounded" %>
+  <%= f.submit "Post Greeting", class: "mt-4 bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700" %>
+<% end %>
+
+<div class="space-y-4">
+  <% @greetings.each do |greeting| %>
+    <div class="bg-gray-100 p-4 rounded shadow">
+      <%= greeting.message %>
+      <span class="text-sm text-gray-500 block mt-2">
+        <%= time_ago_in_words(greeting.created_at) %> ago
+      </span>
+    </div>
+  <% end %>
+</div>
